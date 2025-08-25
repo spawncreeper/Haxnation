@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "formatters": {
+    "standard": {
+      "format": "%(asctime)s [%(levelname)s] %(name)s: %(message)s"
+    }
+  },
+  "handlers": {
+    "console": {
+      "class": "logging.StreamHandler",
+      "formatter": "standard",
+      "level": "INFO"
+    },
+    "file": {
+      "class": "logging.FileHandler",
+      "filename": "D:\\spawn\\Haxnation\\CodeBytes\\storygenrator\\logs\\storygen.log",
+      "formatter": "standard",
+      "level": "INFO",
+      "encoding": "utf-8"
+    }
+  },
+  "loggers": {
+    "generator": {
+      "level": "INFO",
+      "handlers": [
+        "console",
+        "file"
+      ],
+      "propagate": false
+    }
+  },
+  "root": {
+    "level": "INFO",
+    "handlers": [
+      "console",
+      "file"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+# Core dependencies
+Pillow>=9.0.0
+requests>=2.28.0
+numpy>=1.21.0
+pandas>=1.5.0
+
+# Image processing
+opencv-python>=4.6.0
+matplotlib>=3.5.0
+
+# Text processing
+nltk>=3.7
+textblob>=0.17.1
+
+# Utilities
+python-dotenv>=0.19.0
+colorama>=0.4.4
+tqdm>=4.64.0
+
+# Optional: GUI framework
+# Note: tkinter usually comes pre-installed with Python, 
+# so it's not available on PyPI. Do not include it here.
+# If needed, install via system package manager.
+# Example (Ubuntu/Debian): sudo apt-get install python3-tk
+
+# Development
+pytest>=7.0.0
+black>=22.0.0

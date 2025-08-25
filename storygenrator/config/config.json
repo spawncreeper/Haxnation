@@ -1,0 +1,66 @@
+{
+  "project_name": "Haxnation Cyber Bytes Story Generator",
+  "version": "1.0.0",
+  "settings": {
+    "output_format": "png",
+    "story_length": "medium",
+    "theme": "cyber",
+    "auto_archive": true,
+    "max_stories_per_day": 50
+  },
+  "paths": {
+    "csv_source": "D:/spawn/Haxnation/CodeBytes/bleepingcrawler/bleeping_articles.csv",
+    "assets_backgrounds": "D:/spawn/Haxnation/CodeBytes/storygenrator/assets/backgrounds",
+    "assets_logos": "D:/spawn/Haxnation/CodeBytes/storygenrator/assets/logos",
+    "assets_fonts": "D:/spawn/Haxnation/CodeBytes/storygenrator/assets/fonts",
+    "output_stories": "D:/spawn/Haxnation/CodeBytes/storygenrator/output/stories",
+    "output_thumbs": "D:/spawn/Haxnation/CodeBytes/storygenrator/output/thumbnails",
+    "tracking_dir": "D:/spawn/Haxnation/CodeBytes/storygenrator/data/tracking",
+    "log_dir": "D:/spawn/Haxnation/CodeBytes/storygenrator/logs",
+    "archive": "D:/spawn/Haxnation/CodeBytes/storygenrator/output/archive"
+  },
+  "csv_columns": {
+    "title": ["Title", "title", "headline"],
+    "description": ["Description", "description", "summary", "excerpt"],
+    "category": ["Category", "category", "tag", "label"],
+    "date": ["Date", "date", "published", "pub_date"],
+    "url": ["Link", "link", "url", "URL"]
+  },
+  "date_formats": [
+    "%Y-%m-%d",
+    "%Y/%m/%d", 
+    "%d-%m-%Y",
+    "%d/%m/%Y",
+    "%Y-%m-%d %H:%M:%S",
+    "%a, %d %b %Y %H:%M:%S %Z"
+  ],
+  "render": {
+    "canvas_width": 1080,
+    "canvas_height": 1920,
+    "safe_margin": 64,
+    "card_margin_top": 520,
+    "card_padding": 48,
+    "logo_max_width": 210,
+    "logo_top_right_margin": 48,
+    "category_pill_height": 84,
+    "category_pill_left": 64,
+    "category_palette_hex": ["#2723A5", "#1073E8", "#16C8F2", "#0EA5E9"],
+    "title_font": "Inter-Bold.ttf",
+    "title_font_size": 72,
+    "desc_font": "Inter-Regular.ttf", 
+    "desc_font_size": 36,
+    "header_font": "Inter-ExtraBold.ttf",
+    "header_font_size": 56,
+    "text_color_hex": "#1F1F7A",
+    "desc_color_hex": "#374151",
+    "card_bg_hex": "#FFFFFF",
+    "card_radius": 24,
+    "card_shadow": true
+  },
+  "thumbnail": {
+    "enabled": true,
+    "width": 360,
+    "height": 640,
+    "jpg_quality": 85
+  }
+}
